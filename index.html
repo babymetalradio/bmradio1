@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Babymetal Radio | Siempre a tu lado</title>
+  <meta name="description" content="Babymetal Radio - La primera radio online dedicada a Babymetal. Kawaii Metal 24/7 desde México para el mundo.">
+  <meta name="keywords" content="Babymetal, Radio, Kawaii Metal, Sakura Gakuin, BMRadio, Metal Japonés">
+  <meta name="theme-color" content="#0a0a0a">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Babymetal Radio | Siempre a tu lado">
+  <meta property="og:description" content="La primera radio online dedicada a Babymetal. Escucha en vivo 24/7.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://TU-USUARIO.github.io/babymetal-radio/">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon">🦊</span>
+        <span class="logo-text">BABYMETAL<span>RADIO</span></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#en-vivo" class="nav-link">En Vivo</a>
+        <a href="#locutores" class="nav-link">Locutores</a>
+        <a href="#programacion" class="nav-link">Programación</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">🔴 EN VIVO</div>
+      <h1 class="hero-title">
+        BABYMETAL<br>
+        <span class="hero-title-accent">RADIO</span>
+      </h1>
+      <p class="hero-slogan">Siempre a tu lado</p>
+      <p class="hero-desc">
+        La primera radio online dedicada a Babymetal.<br>
+        Kawaii Metal desde México para el mundo 🌎
+      </p>
+      <div class="hero-buttons">
+        <a href="#en-vivo" class="btn btn-primary">
+          <i class="fas fa-play"></i> Escuchar ahora
+        </a>
+        <a href="#locutores" class="btn btn-secondary">
+          Conocer locutores
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Player Section -->
+  <section id="en-vivo" class="player-section">
+    <div class="container">
+      <div class="player-card">
+        <div class="player-visual">
+          <div class="vinyl">
+            <div class="vinyl-inner">
+              <span class="fox">🦊</span>
+            </div>
+          </div>
+          <div class="equalizer">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+        
+        <div class="player-info">
+          <h2>Radio en Vivo</h2>
+          <p class="now-playing" id="nowPlaying">Babymetal Radio • En vivo 24/7</p>
+          
+          <div class="player-controls">
+            <button class="play-btn" id="playBtn" aria-label="Reproducir">
+              <i class="fas fa-play" id="playIcon"></i>
+            </button>
+            <div class="volume-control">
+              <i class="fas fa-volume-up"></i>
+              <input type="range" id="volume" min="0" max="1" step="0.01" value="0.8">
+            </div>
+          </div>
+          
+          <div class="player-status">
+            <span class="status-dot"></span>
+            <span id="statusText">Listo para reproducir</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Audio element (hidden) -->
+      <audio id="radioStream" preload="none">
+        <source src="https://stream.zeno.fm/fvqayaa0k2zuv" type="audio/mpeg">
+        Tu navegador no soporta el audio.
+      </audio>
+    </div>
+  </section>
+
+  <!-- Locutores -->
+  <section id="locutores" class="section locutores">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Locutores</h2>
+        <p class="section-subtitle">Las voces que escuchas todos los días</p>
+      </div>
+      
+      <div class="locutores-grid">
+        <article class="locutor-card">
+          <div class="locutor-avatar">
+            <span>M</span>
+          </div>
+          <div class="locutor-info">
+            <h3>Manuel Vzkz</h3>
+            <span class="locutor-role">Locutor & Fundador</span>
+            <p>
+              Manu es el creador de BMRadio. Lo puedes escuchar en especiales BMRadio, 
+              en <strong>SG Time</strong> los martes a las 20:00 (MX) y en 
+              <strong>Babymetal History</strong> los sábados a las 20:00 (MX).
+            </p>
+          </div>
+        </article>
+        
+        <article class="locutor-card">
+          <div class="locutor-avatar as-metal">
+            <span>A</span>
+          </div>
+          <div class="locutor-info">
+            <h3>Asbiel Huant</h3>
+            <span class="locutor-role">As-Metal</span>
+            <p>
+              Mejor conocido como <strong>As-Metal</strong>, es la nueva incorporación 
+              de locutores. Lo puedes escuchar en <strong>"kitsuneDaO"</strong> 
+              Lunes, Miércoles y Viernes a las 20:00 (MEX) / 22:00 (BOL).
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programación -->
+  <section id="programacion" class="section programacion">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Programación</h2>
+        <p class="section-subtitle">Horarios en hora de México (MX)</p>
+      </div>
+      
+      <div class="schedule">
+        <div class="schedule-item">
+          <div class="schedule-day">Lunes</div>
+          <div class="schedule-show">
+            <strong>kitsuneDaO</strong>
+            <span>20:00 MX • Con As-Metal</span>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-day">Martes</div>
+          <div class="schedule-show">
+            <strong>SG Time</strong>
+            <span>20:00 MX • Con Manu</span>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-day">Miércoles</div>
+          <div class="schedule-show">
+            <strong>kitsuneDaO</strong>
+            <span>20:00 MX • Con As-Metal</span>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-day">Viernes</div>
+          <div class="schedule-show">
+            <strong>kitsuneDaO</strong>
+            <span>20:00 MX • Con As-Metal</span>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-day">Sábado</div>
+          <div class="schedule-show">
+            <strong>Babymetal History</strong>
+            <span>20:00 MX • Con Manu</span>
+          </div>
+        </div>
+        <div class="schedule-item highlight">
+          <div class="schedule-day">24/7</div>
+          <div class="schedule-show">
+            <strong>Música Babymetal + Sakura Gakuin</strong>
+            <span>Auto DJ • Toda la magia</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre Nosotros -->
+  <section id="nosotros" class="section about">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text">
+          <h2 class="section-title">Sobre Nosotros</h2>
+          <p>
+            <strong>Babymetal Radio</strong> es la primera radio online dedicada 
+            a la banda idol japonesa de Kawaii Metal: <strong>BABYMETAL</strong>.
+          </p>
+          <p>
+            Nuestra misión es llevar la música de Babymetal (y de Sakura Gakuin) 
+            a todos los lugares del mundo. De México para el planeta, con 💖 y 🦊.
+          </p>
+          <p class="about-tagline">
+            Babymetal Radio | Siempre a tu lado
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-number">24/7</span>
+            <span class="stat-label">En vivo</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">🦊</span>
+            <span class="stat-label">Kawaii Metal</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">MX</span>
+            <span class="stat-label">Para el mundo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto / Redes -->
+  <section id="contacto" class="section contacto">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Encuéntranos</h2>
+        <p class="section-subtitle">Síguenos y escúchanos en todas partes</p>
+      </div>
+      
+      <div class="social-grid">
+        <a href="https://www.facebook.com/bmradio1" target="_blank" rel="noopener" class="social-card">
+          <i class="fab fa-facebook-f"></i>
+          <span>Facebook</span>
+        </a>
+        <a href="https://zeno.fm/bmradio1/" target="_blank" rel="noopener" class="social-card">
+          <i class="fas fa-broadcast-tower"></i>
+          <span>Zeno.fm</span>
+        </a>
+        <a href="https://onlineradiobox.com/mx/babymetal/" target="_blank" rel="noopener" class="social-card">
+          <i class="fas fa-radio"></i>
+          <span>Online Radio Box</span>
+        </a>
+        <a href="https://www.liveradio.ie/stations/babymetal-radio" target="_blank" rel="noopener" class="social-card">
+          <i class="fas fa-globe"></i>
+          <span>LiveRadio</span>
+        </a>
+        <a href="https://mytuner-radio.com/radio/babymetal-radio-474469/" target="_blank" rel="noopener" class="social-card">
+          <i class="fas fa-music"></i>
+          <span>myTuner</span>
+        </a>
+        <a href="mailto:babymetalradio@gmail.com" class="social-card">
+          <i class="fas fa-envelope"></i>
+          <span>Email</span>
+        </a>
+      </div>
+      
+      <div class="contact-info">
+        <p>
+          <i class="fas fa-envelope"></i> 
+          <a href="mailto:babymetalradio@gmail.com">babymetalradio@gmail.com</a>
+        </p>
+        <p>
+          <i class="fab fa-whatsapp"></i> 
+          <a href="https://wa.me/527151273743" target="_blank" rel="noopener">+52 715 127 3743</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-icon">🦊</span>
+          <span>BABYMETAL RADIO</span>
+        </div>
+        <p class="footer-text">
+          © 2021–2026 Babymetal Radio · Parte de Babymetal Radio Latam<br>
+          De México para el mundo con 💖
+        </p>
+        <p class="footer-disclaimer">
+          Esta es una radio de fans no oficial. Babymetal y sus marcas son propiedad de sus respectivos dueños.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
